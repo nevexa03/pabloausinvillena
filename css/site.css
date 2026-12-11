@@ -1003,8 +1003,4 @@ html.menu-open .msub{opacity:1;transform:none}
   .idx__w{grid-column:1;grid-row:1}
   .idx__d{grid-column:1;grid-row:2}
   .idx__ar{grid-column:2}
-  .idx__l li:last-child a{grid-template-columns:64px minmax(0,1fr) 44px}
-  .idx__l li:last-child .idx__th{display:block;grid-column:1}
-  .idx__l li:last-child .idx__w,.idx__l li:last-child .idx__d{grid-column:2}
-  .idx__l li:last-child .idx__ar{grid-column:3}
 }
