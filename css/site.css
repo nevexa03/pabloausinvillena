@@ -990,3 +990,21 @@ html.menu-open .msub{opacity:1;transform:none}
 .hd a,.hd button{white-space:nowrap}
 @media(max-width:1180px) and (min-width:801px){.logo{font-size:14px;letter-spacing:.2em}}
 @media(max-width:800px){.logo{font-size:13px;letter-spacing:.26em;line-height:1.25}.logo span{display:block}}
+/* v15 · móvil: lista sin miniaturas, autodidacta legible, tarjetas de trayectoria a la medida */
+.ch,.ch[style]{height:auto}
+@media(min-width:801px){.ch{height:auto;min-height:clamp(340px,44vh,460px)}}
+@media(max-width:800px){
+  .ch{height:auto!important;min-height:0}
+  .self{grid-template-columns:1fr;gap:22px;align-items:start;padding:64px 20px 70px}
+  .self h2{font-size:clamp(40px,12.4vw,60px);margin-top:8px}
+  .self__x{font-size:19px;line-height:1.45;font-weight:400;letter-spacing:-.02em}
+  .idx__l a{grid-template-columns:minmax(0,1fr) 44px}
+  .idx__th{display:none}
+  .idx__w{grid-column:1;grid-row:1}
+  .idx__d{grid-column:1;grid-row:2}
+  .idx__ar{grid-column:2}
+  .idx__l li:last-child a{grid-template-columns:64px minmax(0,1fr) 44px}
+  .idx__l li:last-child .idx__th{display:block;grid-column:1}
+  .idx__l li:last-child .idx__w,.idx__l li:last-child .idx__d{grid-column:2}
+  .idx__l li:last-child .idx__ar{grid-column:3}
+}
