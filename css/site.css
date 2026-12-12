@@ -1004,3 +1004,26 @@ html.menu-open .msub{opacity:1;transform:none}
   .idx__d{grid-column:1;grid-row:2}
   .idx__ar{grid-column:2}
 }
+/* v17 · fotos de Pablo: presentación en inicio y contacto */
+.hola{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,96px);align-items:center;padding:clamp(70px,10vw,150px) clamp(20px,5vw,80px);background:var(--cr)}
+.hola__f{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/5;max-height:82svh;box-shadow:0 30px 60px -30px rgba(5,52,26,.45)}
+.hola__f img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.hola h2{font-size:clamp(52px,7.4vw,136px);margin:12px 0 24px}
+.hola__p{font-size:clamp(18px,1.6vw,24px);line-height:1.42;max-width:560px;color:#29443a;margin:0 0 30px;letter-spacing:-.02em}
+.end--f .end__wrap{position:relative;z-index:2;display:grid;grid-template-columns:auto minmax(0,auto);align-items:center;gap:clamp(30px,5vw,90px);padding:0 clamp(20px,5vw,80px)}
+.end--f .end__in{text-align:left;padding:0}
+.end--f h1{font-size:clamp(40px,5vw,96px)}
+.end__ph{margin:0;width:clamp(220px,23vw,350px);aspect-ratio:4/5;border-radius:18px;overflow:hidden;rotate:-3deg;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);outline:6px solid var(--cr)}
+.end__ph img{display:block;width:100%;height:100%;object-fit:cover}
+html.js .end__ph{opacity:0;transform:translate3d(0,24px,0) scale(.96);transition:opacity 1s .2s,transform 1.2s .2s var(--ez)}
+html.js .end.in .end__ph{opacity:1;transform:none}
+@media(max-width:800px){
+  .hola{grid-template-columns:1fr;padding:56px 20px 70px;gap:28px}
+  .hola__f{max-height:68svh}
+  .hola h2{font-size:clamp(46px,14vw,66px);margin:8px 0 18px}
+  .hola__p{font-size:17px}
+  .end--f .end__wrap{grid-template-columns:1fr;justify-items:center;gap:30px}
+  .end--f .end__in{text-align:center}
+  .end__ph{width:min(58vw,260px);outline-width:5px}
+}
+@media(prefers-reduced-motion:reduce){html.js .end__ph{opacity:1;transform:none;transition:none}}
