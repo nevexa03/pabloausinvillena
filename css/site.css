@@ -1027,3 +1027,17 @@ html.js .end.in .end__ph{opacity:1;transform:none}
   .end__ph{width:min(58vw,260px);outline-width:5px}
 }
 @media(prefers-reduced-motion:reduce){html.js .end__ph{opacity:1;transform:none;transition:none}}
+/* v18 · Sobre mí sin foto: el nombre manda */
+.intro--solo{grid-template-columns:1fr;min-height:88svh}
+.intro--solo>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(30px,6vw,110px);align-items:end}
+.intro--solo .k,.intro--solo h1{grid-column:1/-1}
+.intro--solo h1{font-size:clamp(56px,10.6vw,190px);margin:16px 0 clamp(26px,5vh,48px)}
+.intro--solo .lead{font-size:clamp(19px,1.7vw,26px);line-height:1.4;max-width:620px;margin:0}
+.intro--solo .facts{margin:0}
+@media(max-width:800px){
+  .intro--solo{min-height:0;padding-bottom:56px}
+  .intro--solo>div{grid-template-columns:1fr}
+  .intro--solo h1{font-size:clamp(52px,17vw,84px);margin:12px 0 22px}
+  .intro--solo .lead{font-size:18px;margin-bottom:26px}
+}
+@media(min-width:801px){.intro--solo h1{font-size:clamp(60px,12.4vw,230px)}.intro--solo h1 .ln{display:inline-block;margin-right:.18em;vertical-align:top}}
