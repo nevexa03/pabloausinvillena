@@ -1041,3 +1041,8 @@ html.js .end.in .end__ph{opacity:1;transform:none}
   .intro--solo .lead{font-size:18px;margin-bottom:26px}
 }
 @media(min-width:801px){.intro--solo h1{font-size:clamp(60px,12.4vw,230px)}.intro--solo h1 .ln{display:inline-block;margin-right:.18em;vertical-align:top}}
+
+/* v21 etiqueta freelance de la portada */
+.hero__c--tr{max-width:none}
+.hero__av{white-space:nowrap}
+.hero__c .hero__avt,.hero__c .hero__avx{color:inherit}
